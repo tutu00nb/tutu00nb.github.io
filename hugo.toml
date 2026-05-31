@@ -1,4 +1,4 @@
-baseURL = 'https://my-site.github.io/'
+baseURL = 'https://tutu00nb.github.io/'
 locale = 'zh-cn'
 title = 'My Blog'
 theme = 'PaperMod'
