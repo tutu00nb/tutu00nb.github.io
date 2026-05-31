@@ -1,0 +1,8 @@
+baseURL = 'https://my-site.github.io/'
+languageCode = 'zh-cn'
+title = 'My Blog'
+theme = 'PaperMod'
+
+[params]
+  author = 'Me'
+  description = 'A blog powered by Hugo and PaperMod'
